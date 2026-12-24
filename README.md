@@ -7,7 +7,7 @@ writes each numbered section from what you just did.
 ## On your phone
 
 Every push to `main` runs the tests, builds the game and publishes it with GitHub Actions to
-**https://zoldacic.github.io/unwritten/**. Open it on your phone and add it to your home screen
+**https://zoldacic.github.io/Unwritten/**. Open it on your phone and add it to your home screen
 (Chrome: ⋮ → *Add to Home screen*; Safari: Share → *Add to Home Screen*). New pages need a connection.
 Stories and the API key are stored per device; use **Save to file** to move a story.
 
